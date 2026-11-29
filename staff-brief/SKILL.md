@@ -10,7 +10,7 @@ metadata:
     - distributed-systems
 ---
 
-# Learn Good
+# Staff Brief
 
 Turn a technical concept into a spec sheet, like a datasheet for a car part: what it does, how it works, what it costs, how it breaks, and when a different part is better.
 
